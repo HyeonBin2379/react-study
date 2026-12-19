@@ -1,0 +1,5 @@
+{
+  // 저장 시 prettier로 자동 포맷
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
